@@ -1,12 +1,12 @@
 {
-  "version": "0.3.6",
-  "notes": "تعديل فاتورة، موافقة الأدمن على تعديل الأرصدة، عمولات المحافظ، درج الشحن، البقاء داخل البرنامج بعد التحديث",
-  "pub_date": "2026-12-20T12:12:45Z",
+  "version": "0.3.7",
+  "notes": "درج العمولات بجرد فعلي، تقارير العمولات، ترتيب الاستلام والتسليم، خطوط أوضح",
+  "pub_date": "2026-12-20T12:44:07Z",
   "minVersion": "0.0.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dC81ME9XT1JYbGpudURSRUR0b2VoL2xoeEhPS3I2TmJvZ1E5QlFMaEJPOTRMM2tQSi90eHBPTFZ2QXRtZm9TWlRVVWRudFFnVzlSSWZhb1hxNnh3alFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY4NzY1CWZpbGU6Q2FzaGVyb18wLjMuNl94NjQtc2V0dXAuZXhlCkI3YUlSUHdKcjBNSndVQzU5QndzVmlUVlVGTnFwTGZDOU9wWFRQUElrNUFhZE9GSTJETStHWXBmZVpjVlA5NlI0S2NzRTM1em5KOXIzQjFJQ2lza0F3PT0K",
-      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dHhzdmVOKzNUVXppQk4vT1B2MWpPRVN2MUhpUndiVjhUTjFxTDV5ZGNOV2pQcThtWEhDamZZUEVOSUNXRnhtbjBjT0xBb1FaVFFOWVJ5SnNYZS9JTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcwNjQ2CWZpbGU6Q2FzaGVyb18wLjMuN194NjQtc2V0dXAuZXhlCmZEYmRDaGUwZTkyVzM1UXZJSzhaRlJWaHBOSFhuMVhYeDFDaUlXTWVEWUZVdnFhTEthWGFQZHRHQkc5UWJtdTh2UGNXNDg4NWNUWCtwZmFRR1ppdENRPT0K",
+      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.7_x64-setup.exe"
     }
   }
 }
