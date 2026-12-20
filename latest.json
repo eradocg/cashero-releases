@@ -1,12 +1,12 @@
 {
-  "version": "0.3.3",
-  "notes": "ماكينات الشحن برصيد افتتاحي وختامي، شاشات استلام وتسليم الشفت، تنبيه المندوب",
-  "pub_date": "2026-12-20T11:34:25Z",
+  "version": "0.3.4",
+  "notes": "حذف المحافظ والماكينات والأصناف وبداية جديدة كاملة",
+  "pub_date": "2026-12-20T11:48:56Z",
   "minVersion": "0.0.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dHdqMjJxNWpxd1pNTWphY0NwNnJMTnhXYW9PZlJsbkhBUTZIOE8wV3kzeTk0VG5NZURmN1lPNDEydjlKK29NV25xemxWWElybDQ3dWZxaDdNWmU1QlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY2NDY0CWZpbGU6Q2FzaGVyb18wLjMuM194NjQtc2V0dXAuZXhlCm5BOGtoR0I5ZDdCVysvcUY3YklNUGNXeHRlNW9tSnF5RkVYNnRuTUNxNmFvSGRIWmd4WndlTWNCQzhzRzd5Z2NDelg3RTM3OTRyQVM1NUdZK3BNMEJnPT0K",
-      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dDlVVDhoZHRYU2VxWHRIL0JvZzNTY1l3R240U0ppSnZwWkg1K2dFSHdGSFlmRGthVEp3ZWd6ZjNsUHdhaU5zbytvR0Q2Nm5VOUhvV2hMaHlGaVB2R1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY3MzM1CWZpbGU6Q2FzaGVyb18wLjMuNF94NjQtc2V0dXAuZXhlCkRqY2VDMS8vbm1aZi9ZRG1YR1dCcWhxZEVXU1kyWkdYUnNuNmxJNVpGUWdQa20rT0lMaGZkem8ranBnRVNUc0UyWjZ2YVRFS0U2VTk3bHhYOU1PaENnPT0K",
+      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.4_x64-setup.exe"
     }
   }
 }
