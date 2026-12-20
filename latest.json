@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0",
-  "notes": "أول نسخة نهائية",
-  "pub_date": "2026-12-19T22:57:54Z",
+  "version": "0.3.1",
+  "notes": "إصلاح طباعة ملصقات الباركود (مقاس 38×25 مم)",
+  "pub_date": "2026-12-20T01:13:13Z",
   "minVersion": "0.0.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dDU0WU5MTW9Ta1J6SEpXZ0RkSHltUjc5MzM4Y0JKRTN0d3BHQ0xrR0Npd2FjZjc3SzFJTGJYcmd5d3h4cU02aVJjTHlXWlgxQVEyd3ZOVWE0QWM1UEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIxMDYxCWZpbGU6Q2FzaGVyb18wLjMuMF94NjQtc2V0dXAuZXhlClh4U1NxV2pydHhMRjJNeWE3WHBrSkNERkRsS0FxaFJLanVlUVozang3OCsvZ3BqcmdraHliRi96MWlzN1dBN1dGWFU0dE42MGppY3JGbkxyTkJGTUF3PT0K",
-      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dHk4eXE3MkxFeEFFZHRQb3grYW1oMFlQRzRmMy9XREc0Z1lrYktzSDFObzVUVk0yNEp1VGgzSXZGZDFmNEFUOGF0UHYzZHBMYUZhTHRxOVo3b3VxQWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI5MTc5CWZpbGU6Q2FzaGVyb18wLjMuMV94NjQtc2V0dXAuZXhlCmdMa21Rckt2bkJWVDNGaTFkTTJRdzRuakJzWm5KNFdzTmFzR3kzajRNVUxTZTJHTERxRTg3RVVSMjJiNGpOalkxUjkzV1EzQzYwd2QzbGFWV3pyUEJRPT0K",
+      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.1_x64-setup.exe"
     }
   }
 }
