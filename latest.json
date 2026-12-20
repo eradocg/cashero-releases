@@ -1,12 +1,12 @@
 {
-  "version": "0.3.2",
-  "notes": "اختيار مكان العمولة، الأدمن بدون شفت إجباري، سبب إجباري للكاشير في الكاش اليدوي",
-  "pub_date": "2026-12-20T11:00:34Z",
+  "version": "0.3.3",
+  "notes": "ماكينات الشحن برصيد افتتاحي وختامي، شاشات استلام وتسليم الشفت، تنبيه المندوب",
+  "pub_date": "2026-12-20T11:34:25Z",
   "minVersion": "0.0.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dDE5Y3psZW5pN0hMa3dsMWNKL1E5VGlkSkZZRXcyZUU4OUdXZ09rMjRxYWRNOGs2UWpYbmo5RlIyWnlBQm1pUjlHNk5Rak96V0JrVUdtemZvNG90ZUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY0NDM0CWZpbGU6Q2FzaGVyb18wLjMuMl94NjQtc2V0dXAuZXhlCnBZZWt0V1B0czBBZFpMM0ZwamZoNzY0MlBiYVcyUVJzaUFZMUk2VDZRandwcTB0eVp1OXp0M3VBNGdmOHJBUFZRMk13S2pZalVxdkw5cXlmQVhrZEFnPT0K",
-      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dHdqMjJxNWpxd1pNTWphY0NwNnJMTnhXYW9PZlJsbkhBUTZIOE8wV3kzeTk0VG5NZURmN1lPNDEydjlKK29NV25xemxWWElybDQ3dWZxaDdNWmU1QlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY2NDY0CWZpbGU6Q2FzaGVyb18wLjMuM194NjQtc2V0dXAuZXhlCm5BOGtoR0I5ZDdCVysvcUY3YklNUGNXeHRlNW9tSnF5RkVYNnRuTUNxNmFvSGRIWmd4WndlTWNCQzhzRzd5Z2NDelg3RTM3OTRyQVM1NUdZK3BNMEJnPT0K",
+      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.3_x64-setup.exe"
     }
   }
 }
