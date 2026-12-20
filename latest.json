@@ -1,11 +1,11 @@
 {
   "version": "0.3.1",
-  "notes": "منع البيع بدون رصيد، الأدمن بدون شفت إجباري، إزاحة الملصق، لوجو Cashero الافتراضي",
-  "pub_date": "2026-12-20T08:55:10Z",
+  "notes": "درج المحافظ بالمبلغ بس، الصيانة خارج صافي اليوم، عربون واضح، مسح المرتجع",
+  "pub_date": "2026-12-20T10:31:26Z",
   "minVersion": "0.0.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dDdDRnM0WHY1WU1VS1luaHMwTW5qOTNyVFZDNEtCazhmclYza0hkMUlIWVczR3dWTlNmT1dmS2E3eVlTMUpJUXFFZUpPT05iQ0hYd2kvdWttMGdqL1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU2OTEwCWZpbGU6Q2FzaGVyb18wLjMuMV94NjQtc2V0dXAuZXhlCjRxNFNUcXZ5aXZMZGd3ZVpBVXNHQ05jSFRkazNHYk8vbSs5VEdvUFNEbFl4a1pJZnk4YnlKUkJ0N3l5UkJxK01hYUFwUTVQK09Ka2l1THNwY0dmbUFRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dDViNWhEM3hQSVA1NU9hSTZkanUxU3JNbGljTmMwMWwvdVhxeklWbThhd2NaTi9zU1N4dWVvNG11SXJPRG5jRE5EWVJmTmhEUlFHc1VrTnRLY0pKNUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyNjg1CWZpbGU6Q2FzaGVyb18wLjMuMV94NjQtc2V0dXAuZXhlCnUzNzA4b1lobE04Q095Q3RpZEZMTmp6STkrRGdvVmZteVZGWXBQa0duaENUd1BzSXl3TFZVc1hKbGhGeE5MUHp3elBzWWpsNTJpNlJUWG5rTU43ZUR3PT0K",
       "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.1_x64-setup.exe"
     }
   }
