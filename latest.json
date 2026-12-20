@@ -1,12 +1,12 @@
 {
-  "version": "0.3.7",
-  "notes": "درج العمولات بجرد فعلي، تقارير العمولات، ترتيب الاستلام والتسليم، خطوط أوضح",
-  "pub_date": "2026-12-20T12:44:07Z",
+  "version": "0.3.8",
+  "notes": "منع نقص المخزن تحت الصفر",
+  "pub_date": "2026-12-20T13:06:55Z",
   "minVersion": "0.0.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dHhzdmVOKzNUVXppQk4vT1B2MWpPRVN2MUhpUndiVjhUTjFxTDV5ZGNOV2pQcThtWEhDamZZUEVOSUNXRnhtbjBjT0xBb1FaVFFOWVJ5SnNYZS9JTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcwNjQ2CWZpbGU6Q2FzaGVyb18wLjMuN194NjQtc2V0dXAuZXhlCmZEYmRDaGUwZTkyVzM1UXZJSzhaRlJWaHBOSFhuMVhYeDFDaUlXTWVEWUZVdnFhTEthWGFQZHRHQkc5UWJtdTh2UGNXNDg4NWNUWCtwZmFRR1ppdENRPT0K",
-      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaDFmWmhCOGR1dDJGajhWQmRuSE1SRTZSUFlVdG9pMHB0MTRBVm9zbjJ3N3ZPUWp1ZHVGcDBHMVM3dkF6M1ZGQml6V3poMURjODlPZ3RLOGtuNnV3b0RndWNkZFlxRndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcyMDE1CWZpbGU6Q2FzaGVyb18wLjMuOF94NjQtc2V0dXAuZXhlCmdjVThRV0M2Z25QbDI1UXhoV3RoZ09YQzNIK3o0amVhUU9XenZKSWZFdEMyYnIyWXdRWm5wREZnVDc2Tm9jeW16V2RwVS9qVHdOVGdCYWZBeVRhM0JRPT0K",
+      "url": "https://raw.githubusercontent.com/eradocg/cashero-releases/main/Cashero_0.3.8_x64-setup.exe"
     }
   }
 }
